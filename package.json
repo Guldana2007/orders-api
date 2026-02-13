@@ -1,0 +1,25 @@
+{
+  "name": "orders-api",
+  "version": "1.0.0",
+  "description": "Orders Management API with production pagination and filtering",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+  "dev": "nodemon src/server.js",
+  "start": "node src/server.js",
+  "test": "jest",
+  "seed": "node src/seed.js"
+},
+  "keywords": [],
+  "author": "Guldana Kassym-Ashim",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3"
+  }
+}
